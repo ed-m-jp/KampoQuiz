@@ -1,0 +1,11 @@
+# build output
+dist/
+
+# local/runtime data
+data/
+
+#npm packages
+node_modules/
+
+#npm cache
+.npm-cache/

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KampoQuiz</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>KampoQuiz</h1>
+      <div class="mode-switch">
+        <button id="show-user-btn" class="active">Exercise</button>
+        <button id="show-admin-btn">Admin</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="user-screen">
+        <div class="panel" id="selector-panel">
+          <h2>Step 1: Choose between 2 and 5 categories</h2>
+          <p class="hint">The exercise starts after selecting at least 2 categories.</p>
+          <div id="category-selector-list" class="selector-grid"></div>
+          <button id="start-exercise-btn" disabled>Start Exercise</button>
+          <p id="user-message" class="message"></p>
+        </div>
+
+        <div class="panel hidden" id="exercise-panel">
+          <div class="actions">
+            <button id="change-categories-btn">Change Categories</button>
+            <button id="show-answers-btn">Show Answers</button>
+            <button id="reset-btn">Reset</button>
+            <button id="submit-btn" disabled>Submit</button>
+          </div>
+
+          <h2>Word Pool</h2>
+          <div id="pool-dropzone" class="dropzone pool"></div>
+
+          <div id="categories-container" class="categories"></div>
+        </div>
+      </section>
+
+      <section id="admin-screen" class="hidden">
+        <div class="panel">
+          <h2>Categories</h2>
+          <div class="admin-add-row">
+            <input id="new-category-name" type="text" placeholder="New category name" />
+            <button id="add-category-btn">Add Category</button>
+          </div>
+          <div id="admin-categories-list"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Words</h2>
+          <div class="admin-add-row">
+            <input id="new-word-text" type="text" placeholder="New word" />
+            <select id="new-word-category"></select>
+            <button id="add-word-btn">Add Word</button>
+          </div>
+          <div id="admin-words-list"></div>
+          <p id="admin-message" class="message"></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
